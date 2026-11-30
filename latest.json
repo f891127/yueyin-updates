@@ -1,16 +1,16 @@
 {
   "product": "悦音音乐",
   "packageName": "com.yueyin.music",
-  "version": "1.0.51",
-  "versionCode": 52,
+  "version": "1.0.52",
+  "versionCode": 53,
   "minSdk": 24,
-  "apkUrl": "https://files.manuscdn.com/user_upload_by_module/session_file/310519663268610489/RqaQJIShlGSbQJzB.apk",
-  "sha256": "a90164b8b6cc0c7823ae2379edfc4e248f2620151da1de3caed06e3a8550bee5",
+  "apkUrl": "https://files.manuscdn.com/user_upload_by_module/session_file/310519663268610489/utxLNqgEvbiXoPcz.apk",
+  "sha256": "c59098e44e95eb6eba8963584abbf1679e88d335f2b62762dc904e7b46643f84",
   "size": 14712550,
   "releaseDate": "2026-11-30",
   "releaseNotes": [
-    "网盘文件行与下载记录：下载/打开和删除改成两个独立按钮，中间加分隔线，点删除不会再触发下载或打开",
-    "播放页控制区整体左移，落在歌词与右侧清单中间；上一首/播放/下一首和快进快退按键都放大"
+    "设置里新增「播放页默认展开服务器清单」开关：关闭后进入播放页右侧清单默认不显示，点右上角清单图标再展开",
+    "开关改动后下次进入播放页生效，开着时仍保持默认展开"
   ],
   "pageUrl": "/"
 }
