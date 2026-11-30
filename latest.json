@@ -1,0 +1,17 @@
+{
+  "product": "悦音音乐",
+  "packageName": "com.yueyin.music",
+  "version": "1.0.44",
+  "versionCode": 45,
+  "minSdk": 24,
+  "apkUrl": "https://files.manuscdn.com/user_upload_by_module/session_file/310519663268610489/qhpRiKapmuqwvyny.apk",
+  "sha256": "941c30684e66cf19d182d9fed6fee16691e245c3c33d88d29bef17c2e89537cb",
+  "size": 14696166,
+  "releaseDate": "2026-11-30",
+  "releaseNotes": [
+    "修复“检查更新”在移动网络下报 Connection reset：自动改用 HTTP/1.1 连接并多轮重试",
+    "更新包下载同样支持 HTTP/1.1 兜底，CDN 不通时自动改走同源下载页",
+    "检查更新失败时的提示会说明已尝试两种连接方式"
+  ],
+  "pageUrl": "/"
+}
