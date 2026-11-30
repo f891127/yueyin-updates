@@ -1,17 +1,17 @@
 {
   "product": "悦音音乐",
   "packageName": "com.yueyin.music",
-  "version": "1.0.45",
-  "versionCode": 46,
+  "version": "1.0.46",
+  "versionCode": 47,
   "minSdk": 24,
-  "apkUrl": "https://files.manuscdn.com/user_upload_by_module/session_file/310519663268610489/GsFHpVsysxWFJWdw.apk",
-  "sha256": "b1e159822f6eceb852904564013cf96f85b99814c1b59962bf10c3fc1ae97378",
+  "apkUrl": "https://files.manuscdn.com/user_upload_by_module/session_file/310519663268610489/AtHyOiTScKZJjOBV.apk",
+  "sha256": "7fc76550eb04ce8d167413d7b6fca27fca430ce0275a879073b8dc9a57f26297",
   "size": 14696166,
   "releaseDate": "2026-11-30",
   "releaseNotes": [
-    "检查更新不再依赖单一域名：主站同时并行走 jsDelivr 镜像（cdn/fastly/gcore 三个节点），谁先通用谁",
-    "安装包下载新增兜底链路：CDN → 同源下载页 → 自己的网盘（N1），任一可用即可完成更新",
-    "连接方式自动在 HTTP/2 与 HTTP/1.1 间切换，缓解移动网络 Connection reset"
+    "检查更新新增网盘源：清单同时放到 N1 网盘根目录，主站整域被运营商阻断时仍能检查更新",
+    "安装包下载链路：CDN → 同源下载页 → 网盘，任一可用即可完成更新",
+    "清单镜像走 jsDelivr 三个节点，与主站并行请求，谁先通用谁"
   ],
   "pageUrl": "/"
 }
