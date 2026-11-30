@@ -1,16 +1,16 @@
 {
   "product": "悦音音乐",
   "packageName": "com.yueyin.music",
-  "version": "1.0.50",
-  "versionCode": 51,
+  "version": "1.0.51",
+  "versionCode": 52,
   "minSdk": 24,
-  "apkUrl": "https://files.manuscdn.com/user_upload_by_module/session_file/310519663268610489/HTBUFQQfikCpBowO.apk",
-  "sha256": "66d6f48a745cf83f164f0ede95313f0f882cdade02bf97b56f55ea7075eb719a",
+  "apkUrl": "https://files.manuscdn.com/user_upload_by_module/session_file/310519663268610489/RqaQJIShlGSbQJzB.apk",
+  "sha256": "a90164b8b6cc0c7823ae2379edfc4e248f2620151da1de3caed06e3a8550bee5",
   "size": 14712550,
   "releaseDate": "2026-11-30",
   "releaseNotes": [
-    "播放页右侧服务器清单：打开即自动定位到当前播放的歌曲，上方留两首、下方接着排",
-    "切歌后清单自动跟随滚动到新曲目"
+    "网盘文件行与下载记录：下载/打开和删除改成两个独立按钮，中间加分隔线，点删除不会再触发下载或打开",
+    "播放页控制区整体左移，落在歌词与右侧清单中间；上一首/播放/下一首和快进快退按键都放大"
   ],
   "pageUrl": "/"
 }
