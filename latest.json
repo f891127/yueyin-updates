@@ -1,16 +1,17 @@
 {
   "product": "悦音音乐",
   "packageName": "com.yueyin.music",
-  "version": "1.0.47",
-  "versionCode": 48,
+  "version": "1.0.48",
+  "versionCode": 49,
   "minSdk": 24,
-  "apkUrl": "https://files.manuscdn.com/user_upload_by_module/session_file/310519663268610489/oPwgfCLTSlayDoOL.apk",
-  "sha256": "b95ead16e2193e93994351e9b689f9cad7947f6b4abfa8e2c0bc07fcfb4c609c",
+  "apkUrl": "https://files.manuscdn.com/user_upload_by_module/session_file/310519663268610489/nJxwulwWEOazBArk.apk",
+  "sha256": "4c8bb2c5bc0b83246b3c16777d464b9dd18b6c2bf5172e71e2af526b20d3993e",
   "size": 14696166,
   "releaseDate": "2026-11-30",
   "releaseNotes": [
-    "修复“检查更新”误报已是最新：并行多个更新源后取 versionCode 最高的清单，镜像旧缓存不再覆盖真实最新版本",
-    "检查更新同时读取主站、jsDelivr 镜像与网盘 latest.json，任一条可用即可"
+    "网盘下载记录：删除与打开彻底分开，删除先弹确认框，车机上不再一点就打开",
+    "网盘文件列表：删除按钮加大到 48dp 并与下载文字拉开 16dp，减少车机误触",
+    "删除记录时会说明只删本机文件，服务器网盘文件不受影响"
   ],
   "pageUrl": "/"
 }
