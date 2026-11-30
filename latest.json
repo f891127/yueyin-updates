@@ -1,17 +1,16 @@
 {
   "product": "悦音音乐",
   "packageName": "com.yueyin.music",
-  "version": "1.0.46",
-  "versionCode": 47,
+  "version": "1.0.47",
+  "versionCode": 48,
   "minSdk": 24,
-  "apkUrl": "https://files.manuscdn.com/user_upload_by_module/session_file/310519663268610489/AtHyOiTScKZJjOBV.apk",
-  "sha256": "7fc76550eb04ce8d167413d7b6fca27fca430ce0275a879073b8dc9a57f26297",
+  "apkUrl": "https://files.manuscdn.com/user_upload_by_module/session_file/310519663268610489/oPwgfCLTSlayDoOL.apk",
+  "sha256": "b95ead16e2193e93994351e9b689f9cad7947f6b4abfa8e2c0bc07fcfb4c609c",
   "size": 14696166,
   "releaseDate": "2026-11-30",
   "releaseNotes": [
-    "检查更新新增网盘源：清单同时放到 N1 网盘根目录，主站整域被运营商阻断时仍能检查更新",
-    "安装包下载链路：CDN → 同源下载页 → 网盘，任一可用即可完成更新",
-    "清单镜像走 jsDelivr 三个节点，与主站并行请求，谁先通用谁"
+    "修复“检查更新”误报已是最新：并行多个更新源后取 versionCode 最高的清单，镜像旧缓存不再覆盖真实最新版本",
+    "检查更新同时读取主站、jsDelivr 镜像与网盘 latest.json，任一条可用即可"
   ],
   "pageUrl": "/"
 }
