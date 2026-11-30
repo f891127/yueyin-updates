@@ -1,18 +1,16 @@
 {
   "product": "悦音音乐",
   "packageName": "com.yueyin.music",
-  "version": "1.0.49",
-  "versionCode": 50,
+  "version": "1.0.50",
+  "versionCode": 51,
   "minSdk": 24,
-  "apkUrl": "https://files.manuscdn.com/user_upload_by_module/session_file/310519663268610489/nZjFoELfrCxdrwdr.apk",
-  "sha256": "0edb5bd7a702733aab5781f9653c90e893136124e1055dd26d89392a972f3ca5",
-  "size": 14696166,
+  "apkUrl": "https://files.manuscdn.com/user_upload_by_module/session_file/310519663268610489/HTBUFQQfikCpBowO.apk",
+  "sha256": "66d6f48a745cf83f164f0ede95313f0f882cdade02bf97b56f55ea7075eb719a",
+  "size": 14712550,
   "releaseDate": "2026-11-30",
   "releaseNotes": [
-    "车机播放页重新排版：封面更大、歌词字号放大约 40%、三栏按比例铺满，不再留大片空白",
-    "播放/上一首/下一首单独一行并加大，循环与快进快退放第二行，常用键更好按",
-    "右侧服务器歌曲清单默认展开，点右上角清单图标可收起",
-    "底部模块栏补上「设置」，并修正点了跳不到对应页面的问题"
+    "播放页右侧服务器清单：打开即自动定位到当前播放的歌曲，上方留两首、下方接着排",
+    "切歌后清单自动跟随滚动到新曲目"
   ],
   "pageUrl": "/"
 }
