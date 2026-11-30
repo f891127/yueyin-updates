@@ -1,17 +1,17 @@
 {
   "product": "悦音音乐",
   "packageName": "com.yueyin.music",
-  "version": "1.0.44",
-  "versionCode": 45,
+  "version": "1.0.45",
+  "versionCode": 46,
   "minSdk": 24,
-  "apkUrl": "https://files.manuscdn.com/user_upload_by_module/session_file/310519663268610489/qhpRiKapmuqwvyny.apk",
-  "sha256": "941c30684e66cf19d182d9fed6fee16691e245c3c33d88d29bef17c2e89537cb",
+  "apkUrl": "https://files.manuscdn.com/user_upload_by_module/session_file/310519663268610489/GsFHpVsysxWFJWdw.apk",
+  "sha256": "b1e159822f6eceb852904564013cf96f85b99814c1b59962bf10c3fc1ae97378",
   "size": 14696166,
   "releaseDate": "2026-11-30",
   "releaseNotes": [
-    "修复“检查更新”在移动网络下报 Connection reset：自动改用 HTTP/1.1 连接并多轮重试",
-    "更新包下载同样支持 HTTP/1.1 兜底，CDN 不通时自动改走同源下载页",
-    "检查更新失败时的提示会说明已尝试两种连接方式"
+    "检查更新不再依赖单一域名：主站同时并行走 jsDelivr 镜像（cdn/fastly/gcore 三个节点），谁先通用谁",
+    "安装包下载新增兜底链路：CDN → 同源下载页 → 自己的网盘（N1），任一可用即可完成更新",
+    "连接方式自动在 HTTP/2 与 HTTP/1.1 间切换，缓解移动网络 Connection reset"
   ],
   "pageUrl": "/"
 }
