@@ -1,16 +1,17 @@
 {
   "product": "悦音音乐",
   "packageName": "com.yueyin.music",
-  "version": "1.0.52",
-  "versionCode": 53,
+  "version": "1.0.53",
+  "versionCode": 54,
   "minSdk": 24,
-  "apkUrl": "https://files.manuscdn.com/user_upload_by_module/session_file/310519663268610489/utxLNqgEvbiXoPcz.apk",
-  "sha256": "c59098e44e95eb6eba8963584abbf1679e88d335f2b62762dc904e7b46643f84",
+  "apkUrl": "https://files.manuscdn.com/user_upload_by_module/session_file/310519663268610489/bvvxRWdkozTmieVC.apk",
+  "sha256": "b564fa6ec0a1d03b41557edd6c622ec25b6a8d300b242c841ca680d25f849069",
   "size": 14712550,
-  "releaseDate": "2026-11-30",
+  "releaseDate": "2026-12-03",
   "releaseNotes": [
-    "设置里新增「播放页默认展开服务器清单」开关：关闭后进入播放页右侧清单默认不显示，点右上角清单图标再展开",
-    "开关改动后下次进入播放页生效，开着时仍保持默认展开"
+    "修复上一曲/下一曲间歇失灵：不再依赖播放器“超过 3 秒就回到本曲开头”的默认行为，改为显式按队列索引切歌，首尾自动循环，单曲队列也有反馈",
+    "设置新增「在线音质」：原声 / 320k / 192k，默认 320k 由服务器转码，公网缓冲明显更快；转码失败会自动退回原声",
+    "播放器起播门槛从 2.5 秒降到 1.2 秒，最大缓冲拉到 60 秒，弱网更抗卡顿"
   ],
   "pageUrl": "/"
 }
