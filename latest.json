@@ -1,17 +1,16 @@
 {
   "product": "悦音音乐",
   "packageName": "com.yueyin.music",
-  "version": "1.0.53",
-  "versionCode": 54,
+  "version": "1.0.54",
+  "versionCode": 55,
   "minSdk": 24,
-  "apkUrl": "https://files.manuscdn.com/user_upload_by_module/session_file/310519663268610489/bvvxRWdkozTmieVC.apk",
-  "sha256": "b564fa6ec0a1d03b41557edd6c622ec25b6a8d300b242c841ca680d25f849069",
+  "apkUrl": "https://files.manuscdn.com/user_upload_by_module/session_file/310519663268610489/GbXDsHvldgaHQNPl.apk",
+  "sha256": "ff3a344084b53fe082df528ea8848a5dc9b7626b2525c42288f0e8dd50dd658c",
   "size": 14712550,
-  "releaseDate": "2026-12-03",
+  "releaseDate": "2026-12-05",
   "releaseNotes": [
-    "修复上一曲/下一曲间歇失灵：不再依赖播放器“超过 3 秒就回到本曲开头”的默认行为，改为显式按队列索引切歌，首尾自动循环，单曲队列也有反馈",
-    "设置新增「在线音质」：原声 / 320k / 192k，默认 320k 由服务器转码，公网缓冲明显更快；转码失败会自动退回原声",
-    "播放器起播门槛从 2.5 秒降到 1.2 秒，最大缓冲拉到 60 秒，弱网更抗卡顿"
+    "弱网优化：DNS 改为多服务器并发竞速查询并加负缓存，封面和音源统一走该解析器，连接超时 20 秒缩短到 8 秒，改善联通随身 Wi-Fi 等弱网下打开慢、一直转圈的问题",
+    "设置页新增「网络诊断」：把加载拆成 DNS、TCP 连接、TLS 握手、首字节四段分别计时，换到慢的 Wi-Fi 上点一次即可定位卡在哪一段"
   ],
   "pageUrl": "/"
 }
