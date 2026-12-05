@@ -1,17 +1,16 @@
 {
   "product": "悦音音乐",
   "packageName": "com.yueyin.music",
-  "version": "1.0.55",
-  "versionCode": 56,
+  "version": "1.0.56",
+  "versionCode": 57,
   "minSdk": 24,
-  "apkUrl": "https://files.manuscdn.com/user_upload_by_module/session_file/310519663268610489/FOZFhSWuUgSOBuiL.apk",
-  "sha256": "1b0f7a927f5b1d005266ea2d1d1e6969dc66805f4721b3cba32b1e4cf0ddf066",
+  "apkUrl": "https://files.manuscdn.com/user_upload_by_module/session_file/310519663268610489/qCXCydADoHKsilLJ.apk",
+  "sha256": "87b57222368de38decab890be2afe80a513efd9d8b224cacf2f8e201a3bd41f9",
   "size": 14712550,
   "releaseDate": "2026-12-05",
   "releaseNotes": [
-    "精简为自建服务器模式：去掉首页、搜索、歌手、歌单等第三方音源页面，只保留服务器、网盘、我的、设置，打开应用直接进服务器，不再因第三方接口连不上而一直缓冲",
-    "所有网络客户端统一走并发 DNS 解析，音源与服务器客户端超时收紧；检查更新改为哪个源先成功就用哪个，不再干等被运营商掐断的源",
-    "设置页网络诊断改为测自建服务器、网盘和更新源"
+    "设置页新增「播放流测速」：实际下载当前歌曲音频流 3 秒，直接给出真实 KB/s 和首字节时间，并提示 320k 需 40 KB/s、原声 FLAC 需 150 KB/s 以上，用来判断卡顿到底卡在带宽还是服务器",
+    "本次不改变任何音质设置"
   ],
   "pageUrl": "/"
 }
