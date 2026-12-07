@@ -1,16 +1,16 @@
 {
   "product": "悦音音乐",
   "packageName": "com.yueyin.music",
-  "version": "1.0.56",
-  "versionCode": 57,
+  "version": "1.0.57",
+  "versionCode": 58,
   "minSdk": 24,
-  "apkUrl": "https://files.manuscdn.com/user_upload_by_module/session_file/310519663268610489/qCXCydADoHKsilLJ.apk",
-  "sha256": "87b57222368de38decab890be2afe80a513efd9d8b224cacf2f8e201a3bd41f9",
+  "apkUrl": "https://files.manuscdn.com/user_upload_by_module/session_file/310519663268610489/GuaCHZbFgrUDEXUU.apk",
+  "sha256": "9369100c4e51e0132fc1f4386f8cc1069130436bc1dc5ae3fc61a7ef324152bb",
   "size": 14712550,
-  "releaseDate": "2026-12-05",
+  "releaseDate": "2026-12-07",
   "releaseNotes": [
-    "设置页新增「播放流测速」：实际下载当前歌曲音频流 3 秒，直接给出真实 KB/s 和首字节时间，并提示 320k 需 40 KB/s、原声 FLAC 需 150 KB/s 以上，用来判断卡顿到底卡在带宽还是服务器",
-    "本次不改变任何音质设置"
+    "修下一曲/上一曲首次按键失效：播放器内部队列和界面列表长度不一致时，按索引跳转会越界变成空操作，现在改为按当前列表整体重建再定位，并强制 prepare，按键一次就生效",
+    "队列尚未同步时（服务刚启动、刚连上播放器）改走播放器自身的下一首/上一首兜底，不再出现第一次按没反应"
   ],
   "pageUrl": "/"
 }
