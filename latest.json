@@ -1,16 +1,16 @@
 {
   "product": "悦音音乐",
   "packageName": "com.yueyin.music",
-  "version": "1.0.58",
-  "versionCode": 59,
+  "version": "1.0.59",
+  "versionCode": 60,
   "minSdk": 24,
-  "apkUrl": "https://files.manuscdn.com/user_upload_by_module/session_file/310519663268610489/hmzaCcJoyqHsDmSH.apk",
-  "sha256": "afc05c424a4eb601bf1b7e2b5548b806d30e79d250b188e17d19a0baceccb7fa",
-  "size": 14712550,
-  "releaseDate": "2026-12-08",
+  "apkUrl": "https://files.manuscdn.com/user_upload_by_module/session_file/310519663268610489/rFHYDbZbdzfwkZyl.apk",
+  "sha256": "48cdad90ac0a877efe16a1d02a179de1ef224d881ab01ef333ad7ca210d45cff",
+  "size": 14712590,
+  "releaseDate": "2026-12-10",
   "releaseNotes": [
-    "服务器页修复：第一次没刷出歌曲列表时，会自动按 2/4/6/8/10 秒重试，最多 5 次，不再出现进来空着、之后永远不刷新",
-    "全部歌曲列表拿到数据后自动定位到当前正在播放的那首，并提前两行露出上下文"
+    "车机弱网优化：播放期间持有高性能 WifiLock，车机 Wi-Fi 不会在播放时进省电，解决「响应头回来了、正文却卡好几秒」",
+    "封面请求限制到 3 并发/每域 2 并改走 HTTP/1.1，车机链路丢包重传时不会再所有请求一起停顿"
   ],
   "pageUrl": "/"
 }
