@@ -1,17 +1,17 @@
 {
   "product": "悦音音乐",
   "packageName": "com.yueyin.music",
-  "version": "1.0.61",
-  "versionCode": 62,
+  "version": "1.0.62",
+  "versionCode": 63,
   "minSdk": 24,
-  "apkUrl": "https://files.manuscdn.com/user_upload_by_module/session_file/310519663268610489/GwRNMaKmjkAEovrU.apk",
-  "sha256": "cd5d50a8493bcc7ecf1abb7ac17da62c5b7c1f380dedaca4957c652a4633d8a8",
-  "size": 14712590,
+  "apkUrl": "https://files.manuscdn.com/user_upload_by_module/session_file/310519663268610489/SHHcVyQCHutcArvt.apk",
+  "sha256": "1bafff620d03f264f642c31c15d575f64844dbf66e6de26162f918f793dbcb33",
+  "size": 14728974,
   "releaseDate": "2026-12-10",
   "releaseNotes": [
-    "兼容模式播放改走本地缓冲代理，弱网不再断流",
-    "后台全速预取当前曲目，播放器从本机读取，抖动不影响播放",
-    "支持拖动进度后就近重新取流"
+    "设置页新增实时播放诊断，可看缓冲次数与进度停滞",
+    "实时显示本地预取百分比与下载速率",
+    "车机上截图即可定位卡在解码还是网络"
   ],
   "pageUrl": "/"
 }
