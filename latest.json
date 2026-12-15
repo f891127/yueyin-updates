@@ -1,16 +1,16 @@
 {
   "product": "悦音音乐",
   "packageName": "com.yueyin.music",
-  "version": "1.0.66",
-  "versionCode": 67,
+  "version": "1.0.67",
+  "versionCode": 68,
   "minSdk": 24,
-  "apkUrl": "https://yueyin-mgcpralv.manus.space/downloads/YueYinMusic-1.0.66.apk",
-  "sha256": "139d74f96c4e97d74a87613d48fbf14476894da76f516122d1ccb4be16a951ef",
-  "size": 14876430,
+  "apkUrl": "https://yueyin-mgcpralv.manus.space/downloads/YueYinMusic-1.0.67.apk",
+  "sha256": "c2281c84ad686ab453a9956110b5bb7a43f60ec718c8bb472fc3713f6a8510ef",
+  "size": 14892814,
   "releaseDate": "2026-12-15",
   "releaseNotes": [
-    "生日管家支持编辑与删除：点条目可选编辑或删除，编辑可改姓名、身份证号、公历生日，农历自动重算",
-    "没有身份证号也能直接填生日日期；网页端 drive.xhgkgw.cc 可同步录入"
+    "生日可以直接按农历填：编辑框里切换「按公历填 / 按农历填」，农历填出生年份+月+日+闰月，自动反推公历生日，倒计时按你填的农历算",
+    "修复应用内更新下载反复循环：之前给清单请求设的 9 秒总超时把 14MB 安装包反复掐断，现在下载走独立通道"
   ],
   "pageUrl": "/"
 }
