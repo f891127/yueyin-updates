@@ -1,16 +1,15 @@
 {
   "product": "悦音音乐",
   "packageName": "com.yueyin.music",
-  "version": "1.0.67",
-  "versionCode": 68,
+  "version": "1.0.68",
+  "versionCode": 69,
   "minSdk": 24,
-  "apkUrl": "https://yueyin-mgcpralv.manus.space/downloads/YueYinMusic-1.0.67.apk",
-  "sha256": "c2281c84ad686ab453a9956110b5bb7a43f60ec718c8bb472fc3713f6a8510ef",
+  "apkUrl": "https://yueyin-mgcpralv.manus.space/downloads/YueYinMusic-1.0.68.apk",
+  "sha256": "031e490aa5b02b609be2c2a95e54f70fb6a330b599c777d697798e4db14bea17",
   "size": 14892814,
   "releaseDate": "2026-12-15",
   "releaseNotes": [
-    "生日可以直接按农历填：编辑框里切换「按公历填 / 按农历填」，农历填出生年份+月+日+闰月，自动反推公历生日，倒计时按你填的农历算",
-    "修复应用内更新下载反复循环：之前给清单请求设的 9 秒总超时把 14MB 安装包反复掐断，现在下载走独立通道"
+    "生日页标题位置调整：与网盘页对齐，不再贴顶，去掉左上角返回箭头（底部主菜单可直接切换）"
   ],
   "pageUrl": "/"
 }
