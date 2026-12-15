@@ -1,15 +1,16 @@
 {
   "product": "悦音音乐",
   "packageName": "com.yueyin.music",
-  "version": "1.0.68",
-  "versionCode": 69,
+  "version": "1.0.69",
+  "versionCode": 70,
   "minSdk": 24,
-  "apkUrl": "https://yueyin-mgcpralv.manus.space/downloads/YueYinMusic-1.0.68.apk",
-  "sha256": "031e490aa5b02b609be2c2a95e54f70fb6a330b599c777d697798e4db14bea17",
+  "apkUrl": "https://yueyin-mgcpralv.manus.space/downloads/YueYinMusic-1.0.69.apk",
+  "sha256": "c43f225853cad3624d50a3f459994781b869f8ef081a9e06671d4b4a9c15766c",
   "size": 14892814,
   "releaseDate": "2026-12-15",
   "releaseNotes": [
-    "生日页标题位置调整：与网盘页对齐，不再贴顶，去掉左上角返回箭头（底部主菜单可直接切换）"
+    "修复「检查更新」提示旧版本：镜像节点缓存了 1.0.63 的清单，现在镜像请求带时间戳绕过缓存，并且只认版本号最大的清单",
+    "生日页标题下移、去掉返回箭头，与网盘页一致"
   ],
   "pageUrl": "/"
 }
