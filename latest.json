@@ -1,17 +1,17 @@
 {
   "product": "悦音音乐",
   "packageName": "com.yueyin.music",
-  "version": "1.0.63",
-  "versionCode": 64,
+  "version": "1.0.65",
+  "versionCode": 66,
   "minSdk": 24,
-  "apkUrl": "https://files.manuscdn.com/user_upload_by_module/session_file/310519663268610489/ODCTLZTSJfnGGIwt.apk",
-  "sha256": "5716d803bec4da73409d6808551f7568fd5545792d60d9f4e58fe5de215fac54",
-  "size": 14728974,
-  "releaseDate": "2026-12-10",
+  "apkUrl": "https://yueyin-mgcpralv.manus.space/downloads/YueYinMusic-1.0.65.apk",
+  "sha256": "5816226da489a410052e5a3de0e84a680dde1c0a6ba21848d824ce7d089e6fe1",
+  "size": 14876430,
+  "releaseDate": "2026-12-15",
   "releaseNotes": [
-    "断流自动重连并断点续传，不再卡在缓存末尾",
-    "重连次数、预取百分比可在播放诊断里看到",
-    "车机 Wi-Fi 中途断开也能接着下载"
+    "新增生日管家：姓名+身份证号自动算农历生日",
+    "按 7 天、30 天内分组显示倒计时与周岁",
+    "数据存在 N1 网盘，网页端也能录入"
   ],
   "pageUrl": "/"
 }
