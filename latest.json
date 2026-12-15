@@ -1,17 +1,16 @@
 {
   "product": "悦音音乐",
   "packageName": "com.yueyin.music",
-  "version": "1.0.65",
-  "versionCode": 66,
+  "version": "1.0.66",
+  "versionCode": 67,
   "minSdk": 24,
-  "apkUrl": "https://yueyin-mgcpralv.manus.space/downloads/YueYinMusic-1.0.65.apk",
-  "sha256": "5816226da489a410052e5a3de0e84a680dde1c0a6ba21848d824ce7d089e6fe1",
+  "apkUrl": "https://yueyin-mgcpralv.manus.space/downloads/YueYinMusic-1.0.66.apk",
+  "sha256": "139d74f96c4e97d74a87613d48fbf14476894da76f516122d1ccb4be16a951ef",
   "size": 14876430,
   "releaseDate": "2026-12-15",
   "releaseNotes": [
-    "新增生日管家：姓名+身份证号自动算农历生日",
-    "按 7 天、30 天内分组显示倒计时与周岁",
-    "数据存在 N1 网盘，网页端也能录入"
+    "生日管家支持编辑与删除：点条目可选编辑或删除，编辑可改姓名、身份证号、公历生日，农历自动重算",
+    "没有身份证号也能直接填生日日期；网页端 drive.xhgkgw.cc 可同步录入"
   ],
   "pageUrl": "/"
 }
