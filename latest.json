@@ -1,17 +1,17 @@
 {
   "product": "悦音音乐",
   "packageName": "com.yueyin.music",
-  "version": "1.0.71",
-  "versionCode": 72,
+  "version": "1.0.72",
+  "versionCode": 73,
   "minSdk": 24,
-  "apkUrl": "https://yueyin-mgcpralv.manus.space/downloads/YueYinMusic-1.0.71.apk",
-  "sha256": "0cd09d3b2e4b9f65f588614c990a821ef2e99a0d061fdc907e0fc9438e7e9ee1",
+  "apkUrl": "https://yueyin-mgcpralv.manus.space/downloads/YueYinMusic-1.0.72.apk",
+  "sha256": "1e5e6b7ee50266ecbae20fccdafd1e25f6ba77872c9c914f0e6d599db629ccb2",
   "size": 14892814,
   "releaseDate": "2026-12-22",
   "releaseNotes": [
-    "修复\"自动暂停后不继续\"：音频焦点被临时占用或输出通道切换导致暂停时，焦点回来/通道接回后自动续播（原来会一直停在暂停状态）",
-    "车机上\"音频设备断开\"广播常是输出通道切换，4 秒后自动接回",
-    "播放诊断新增\"最近暂停\"原因，方便定位是谁按了暂停"
+    "修复\"反复预取\"：Navidrome 的 /rest/stream 不支持 Range 断点续传，之前一断线就从字节 0 重下、并把已缓存计数清零",
+    "现在先探测服务端是否支持 Range：不支持时不再主动掐断连接（交给 20 秒超时），重下时也不会覆盖已缓存的头部",
+    "包含上一版的\"外部暂停后自动续播\"修复"
   ],
   "pageUrl": "/"
 }
