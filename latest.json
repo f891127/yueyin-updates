@@ -1,17 +1,17 @@
 {
   "product": "悦音音乐",
   "packageName": "com.yueyin.music",
-  "version": "1.0.70",
-  "versionCode": 71,
+  "version": "1.0.71",
+  "versionCode": 72,
   "minSdk": 24,
-  "apkUrl": "https://yueyin-mgcpralv.manus.space/downloads/YueYinMusic-1.0.70.apk",
-  "sha256": "70bb5cf73e1db5f99320269d6a2f1f90b1f44d2d2d77fc8c49531aaae45e18e9",
+  "apkUrl": "https://yueyin-mgcpralv.manus.space/downloads/YueYinMusic-1.0.71.apk",
+  "sha256": "0cd09d3b2e4b9f65f588614c990a821ef2e99a0d061fdc907e0fc9438e7e9ee1",
   "size": 14892814,
   "releaseDate": "2026-12-22",
   "releaseNotes": [
-    "修复车机弱网下\"上游静默\"导致的长时间卡顿：4 秒无数据即断开并用 Range 续传（原来要等 30 秒超时）",
-    "兼容模式起播前先缓存 512KB 安全垫，回环连接关闭 Nagle、块大小提到 64KB",
-    "播放诊断的停滞次数改为按次统计，并新增静默重连计数"
+    "修复\"自动暂停后不继续\"：音频焦点被临时占用或输出通道切换导致暂停时，焦点回来/通道接回后自动续播（原来会一直停在暂停状态）",
+    "车机上\"音频设备断开\"广播常是输出通道切换，4 秒后自动接回",
+    "播放诊断新增\"最近暂停\"原因，方便定位是谁按了暂停"
   ],
   "pageUrl": "/"
 }
