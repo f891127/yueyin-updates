@@ -1,16 +1,17 @@
 {
   "product": "悦音音乐",
   "packageName": "com.yueyin.music",
-  "version": "1.0.69",
-  "versionCode": 70,
+  "version": "1.0.70",
+  "versionCode": 71,
   "minSdk": 24,
-  "apkUrl": "https://yueyin-mgcpralv.manus.space/downloads/YueYinMusic-1.0.69.apk",
-  "sha256": "c43f225853cad3624d50a3f459994781b869f8ef081a9e06671d4b4a9c15766c",
+  "apkUrl": "https://yueyin-mgcpralv.manus.space/downloads/YueYinMusic-1.0.70.apk",
+  "sha256": "70bb5cf73e1db5f99320269d6a2f1f90b1f44d2d2d77fc8c49531aaae45e18e9",
   "size": 14892814,
-  "releaseDate": "2026-12-15",
+  "releaseDate": "2026-12-22",
   "releaseNotes": [
-    "修复「检查更新」提示旧版本：镜像节点缓存了 1.0.63 的清单，现在镜像请求带时间戳绕过缓存，并且只认版本号最大的清单",
-    "生日页标题下移、去掉返回箭头，与网盘页一致"
+    "修复车机弱网下\"上游静默\"导致的长时间卡顿：4 秒无数据即断开并用 Range 续传（原来要等 30 秒超时）",
+    "兼容模式起播前先缓存 512KB 安全垫，回环连接关闭 Nagle、块大小提到 64KB",
+    "播放诊断的停滞次数改为按次统计，并新增静默重连计数"
   ],
   "pageUrl": "/"
 }
