@@ -1,17 +1,17 @@
 {
   "product": "悦音音乐",
   "packageName": "com.yueyin.music",
-  "version": "1.0.73",
-  "versionCode": 74,
+  "version": "1.0.74",
+  "versionCode": 75,
   "minSdk": 24,
-  "apkUrl": "https://yueyin-mgcpralv.manus.space/downloads/YueYinMusic-1.0.73.apk",
-  "sha256": "788cb3f99df0042cdc075282d5fe07c23634c4aaea5d35d2f1597dbe674b3b8c",
+  "apkUrl": "https://yueyin-mgcpralv.manus.space/downloads/YueYinMusic-1.0.74.apk",
+  "sha256": "38a6367f87a5ad272985a9ed29cfb9ff488142229c77dbc9fae746e374faa693",
   "size": 14892814,
   "releaseDate": "2026-12-23",
   "releaseNotes": [
-    "缓存按歌曲复用：重开引擎、重新点播放不再从头预取，已缓存的部分继续用",
-    "播放线程僵住 6 秒自动重启解码并从当前位置接回（之前会一直停着）",
-    "MediaPlayer 持有唤醒锁，减少车机熄屏/后台时被挂起"
+    "缓存改用歌曲 ID 作 key（Subsonic 流地址每次带随机 salt，之前按 URL 存等于永远命中不了）",
+    "整首缓存好之后直接播本地文件，绕开回环 HTTP——数据全在本地却僵住的问题从根上消失",
+    "起播安全垫按剩余长度自适应，不再在文件末尾干等"
   ],
   "pageUrl": "/"
 }
