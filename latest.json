@@ -1,16 +1,17 @@
 {
   "product": "悦音音乐",
   "packageName": "com.yueyin.music",
-  "version": "1.0.77",
-  "versionCode": 78,
+  "version": "1.0.78",
+  "versionCode": 79,
   "minSdk": 24,
-  "apkUrl": "https://yueyin-mgcpralv.manus.space/downloads/YueYinMusic-1.0.77.apk",
-  "sha256": "17e9887cdb81ac37227bc585468030b2d9dedc08e2080c2f515da64f8baa6cd7",
-  "size": 14892814,
+  "apkUrl": "https://yueyin-mgcpralv.manus.space/downloads/YueYinMusic-1.0.78.apk",
+  "sha256": "6baab22771a0aaeaf26837d16122a3f4dc95fdc7ff40b5ba8bdfbb396f4bba5c",
+  "size": 14909198,
   "releaseDate": "2026-12-24",
   "releaseNotes": [
-    "修复本地文件播放「一秒停一秒」：先掐断还在写同一文件的下载线程",
-    "本地缓存不可解码时自动丢弃并重下"
+    "撤掉「坏缓存删掉重下」的死循环，不再无限重新缓存",
+    "播放这一首时自动把下一首整首缓存好，切歌不用等",
+    "同一首歌只跑一个下载线程，避免抢写文件"
   ],
   "pageUrl": "/"
 }
