@@ -1,17 +1,16 @@
 {
   "product": "悦音音乐",
   "packageName": "com.yueyin.music",
-  "version": "1.0.76",
-  "versionCode": 77,
+  "version": "1.0.77",
+  "versionCode": 78,
   "minSdk": 24,
-  "apkUrl": "https://yueyin-mgcpralv.manus.space/downloads/YueYinMusic-1.0.76.apk",
-  "sha256": "0203ae3c67f5444dc1f56cf3e91f5ddda10e7c9c0a6fbb6fdaf6a22fbac16397",
+  "apkUrl": "https://yueyin-mgcpralv.manus.space/downloads/YueYinMusic-1.0.77.apk",
+  "sha256": "17e9887cdb81ac37227bc585468030b2d9dedc08e2080c2f515da64f8baa6cd7",
   "size": 14892814,
   "releaseDate": "2026-12-24",
   "releaseNotes": [
-    "播放改为整首下载后播本地，绕开卡死的回环代理",
-    "修复进度在走却没声音：强制 STREAM_MUSIC 音频流类型",
-    "诊断新增「上游」失败原因与播放器音量"
+    "修复本地文件播放「一秒停一秒」：先掐断还在写同一文件的下载线程",
+    "本地缓存不可解码时自动丢弃并重下"
   ],
   "pageUrl": "/"
 }
