@@ -1,17 +1,17 @@
 {
   "product": "悦音音乐",
   "packageName": "com.yueyin.music",
-  "version": "1.0.74",
-  "versionCode": 75,
+  "version": "1.0.75",
+  "versionCode": 76,
   "minSdk": 24,
-  "apkUrl": "https://yueyin-mgcpralv.manus.space/downloads/YueYinMusic-1.0.74.apk",
-  "sha256": "38a6367f87a5ad272985a9ed29cfb9ff488142229c77dbc9fae746e374faa693",
+  "apkUrl": "https://yueyin-mgcpralv.manus.space/downloads/YueYinMusic-1.0.75.apk",
+  "sha256": "bf973688b1ad5296ce1c6b86fd544923bbd83606471c8ad67e2112e5747c064f",
   "size": 14892814,
-  "releaseDate": "2026-12-23",
+  "releaseDate": "2026-12-24",
   "releaseNotes": [
-    "缓存改用歌曲 ID 作 key（Subsonic 流地址每次带随机 salt，之前按 URL 存等于永远命中不了）",
-    "整首缓存好之后直接播本地文件，绕开回环 HTTP——数据全在本地却僵住的问题从根上消失",
-    "起播安全垫按剩余长度自适应，不再在文件末尾干等"
+    "修复弱网下\"检测不到新版本\"：主站清单只等 4 秒，车机几十 KB/s 时握手就超时，结果拿镜像里缓存的旧清单当答案",
+    "现在主站最多等 15 秒，主站没回来或回来是旧缓存时再给镜像 4 秒，旧于当前安装版本还会继续等",
+    "主站清单请求带上时间戳，绕开 CDN 缓存"
   ],
   "pageUrl": "/"
 }
