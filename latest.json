@@ -1,17 +1,18 @@
 {
   "product": "悦音音乐",
   "packageName": "com.yueyin.music",
-  "version": "1.0.79",
-  "versionCode": 80,
+  "version": "1.0.80",
+  "versionCode": 81,
   "minSdk": 24,
-  "apkUrl": "https://yueyin-mgcpralv.manus.space/downloads/YueYinMusic-1.0.79.apk",
-  "sha256": "50e3bfeb4057058caaa91999fe91a3067b966b90fc6218e506a457d36be781fc",
-  "size": 14909198,
+  "apkUrl": "https://yueyin-mgcpralv.manus.space/downloads/YueYinMusic-1.0.80.apk",
+  "sha256": "589c19d348779ba351dd116d263667730ab717a6ebb992af7b2bbec1d705d266",
+  "size": 14909206,
   "releaseDate": "2026-12-25",
   "releaseNotes": [
-    "缓存只认完整标记，半截文件不再拿去播",
-    "读到 EOF 就认完成，不再被 content-length 卡在 96%",
-    "尾部停发重连重下一次，两次拿不全退回边下边播"
+    "修复下载完成与失败通知丢失，避免停在99%一直等待",
+    "独立临时文件完整下载后提交，取消切歌不再互相覆盖",
+    "限制自动恢复次数，避免无限重新缓存",
+    "本地播放时自动预缓存下一曲"
   ],
   "pageUrl": "/"
 }
